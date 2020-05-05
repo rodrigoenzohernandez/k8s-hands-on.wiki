@@ -40,11 +40,12 @@ Utiliza un servicio Cluster IP _(Permite la comunicación entre pods)_
 * Tener instalado minikube o algún otra herramienta para la adminsitración de clusters
 * Tener creado un cluster
 
-### 
+### How-To
 
 **1)** Descargar el repo: `git clone https://github.com/rodrigoenzohernandez/k8s-hands-on.git`
 
 **2)** Creamos las imágenes que serán consumidas por los manifiestos de k8s:
+
 **2.1. Imagen Back End**
 
 `rohernandez@rohernandezOmen:~/Escritorio/kubernetes/k8s-hands-on/backend$ docker build -t backend-k8s-hands-on:v1 -f Dockerfile .`
